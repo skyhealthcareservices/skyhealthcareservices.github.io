@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Italiana&amp;family=Manrope:wght@300;400;600;700&amp;display=swap');
+    </style>
+    <linearGradient id="bg-y" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141A18"/>
+      <stop offset="100%" stop-color="#0C1210"/>
+    </linearGradient>
+    <linearGradient id="lp-y" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1B2722" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#141A18" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#141A18" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cta-fill-y" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8DA399" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#8DA399" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base background -->
+  <rect width="1200" height="675" fill="url(#bg-y)"/>
+  <!-- Left panel subtle tint -->
+  <rect width="595" height="675" fill="url(#lp-y)"/>
+  <!-- Ambient right glow -->
+  <ellipse cx="870" cy="337" rx="350" ry="320" fill="#8DA399" fill-opacity="0.04"/>
+
+  <!-- Mandala decoration (right side, behind content) -->
+  <g transform="translate(880, 340)" fill="none" stroke="#8DA399">
+    <circle r="265" stroke-opacity="0.04" stroke-width="1.5"/>
+    <circle r="205" stroke-opacity="0.05" stroke-width="1"/>
+    <circle r="148" stroke-opacity="0.055" stroke-width="1"/>
+    <circle r="90"  stroke-opacity="0.065" stroke-width="1"/>
+    <circle r="36"  stroke-opacity="0.08"  stroke-width="1"/>
+    <line x1="-265" y1="0"    x2="265"  y2="0"    stroke-opacity="0.022" stroke-width="1"/>
+    <line x1="0"    y1="-265" x2="0"    y2="265"  stroke-opacity="0.022" stroke-width="1"/>
+    <line x1="-187" y1="-187" x2="187"  y2="187"  stroke-opacity="0.022" stroke-width="1"/>
+    <line x1="187"  y1="-187" x2="-187" y2="187"  stroke-opacity="0.022" stroke-width="1"/>
+  </g>
+
+  <!-- Top accent bar -->
+  <rect width="1200" height="5" fill="#8DA399" opacity="0.8"/>
+  <!-- Bottom accent bar -->
+  <rect y="670" width="1200" height="5" fill="#8DA399" opacity="0.3"/>
+  <!-- Top thin inner line -->
+  <rect y="5" width="1200" height="1" fill="#8DA399" opacity="0.15"/>
+
+  <!-- Vertical divider -->
+  <line x1="595" y1="68" x2="595" y2="608" stroke="#8DA399" stroke-opacity="0.18" stroke-width="1"/>
+  <!-- Divider terminal diamonds -->
+  <polygon points="595,62 600,69 595,76 590,69" fill="#8DA399" fill-opacity="0.4"/>
+  <polygon points="595,599 600,606 595,613 590,606" fill="#8DA399" fill-opacity="0.22"/>
+
+
+  <!-- ═══════════ LEFT COLUMN ═══════════ -->
+
+  <!-- Eyebrow -->
+  <text x="68" y="97"
+    font-family="'Manrope', sans-serif"
+    font-size="9.5"
+    fill="#C5A065"
+    letter-spacing="2.2"
+    font-weight="700">A UNIT OF SKY HEALTHCARE CENTER SERVICE PVT. LTD.</text>
+
+  <!-- Gold rule -->
+  <rect x="68" y="107" width="50" height="1.5" fill="#C5A065" opacity="0.6" rx="0.75"/>
+  <rect x="122" y="107" width="20" height="1.5" fill="#C5A065" opacity="0.22" rx="0.75"/>
+
+  <!-- Main title -->
+  <text x="68" y="170"
+    font-family="'Italiana', serif"
+    font-size="52"
+    fill="#FFFFFF"
+    letter-spacing="3.5">SKY HEALTHCARE</text>
+
+  <!-- Branch sub-title -->
+  <text x="68" y="210"
+    font-family="'Italiana', serif"
+    font-size="28"
+    fill="#8DA399"
+    letter-spacing="2">YOGA &amp; WELLNESS CENTER</text>
+
+  <!-- English tagline -->
+  <text x="68" y="248"
+    font-family="'Manrope', sans-serif"
+    font-size="13.5"
+    fill="#C5A065"
+    font-style="italic"
+    letter-spacing="0.5">Holistic Physical &amp; Mental Harmony</text>
+
+  <!-- Hindi tagline -->
+  <text x="68" y="268"
+    font-family="'Manrope', sans-serif"
+    font-size="12"
+    fill="#8DA399"
+    opacity="0.82">"शारीरिक और मानसिक संतुलन"</text>
+
+  <!-- Sage accent rule -->
+  <rect x="68" y="291" width="66" height="2" fill="#8DA399" rx="1"/>
+  <rect x="138" y="292" width="26" height="1" fill="#8DA399" opacity="0.28" rx="0.5"/>
+
+  <!-- Quote / philosophy block -->
+  <rect x="68" y="320" width="2.5" height="56" fill="#8DA399" opacity="0.5" rx="1.25"/>
+  <text x="84" y="340"
+    font-family="'Manrope', sans-serif"
+    font-size="13"
+    fill="#C8C5BC"
+    font-style="italic">"Wellness is the complete integration of</text>
+  <text x="84" y="358"
+    font-family="'Manrope', sans-serif"
+    font-size="13"
+    fill="#C8C5BC"
+    font-style="italic">body, mind, and spirit."</text>
+  <text x="84" y="376"
+    font-family="'Manrope', sans-serif"
+    font-size="11"
+    fill="#8DA399"
+    opacity="0.65">— Wellness Philosophy</text>
+
+  <!-- Lotus icon (abstract, purely decorative) -->
+  <g transform="translate(88, 458)" fill="#8DA399">
+    <!-- Center petal -->
+    <path d="M0,2 C-7,-15 -7,-36 0,-40 C7,-36 7,-15 0,2Z" fill-opacity="0.38"/>
+    <!-- Left petal -->
+    <path d="M0,2 C-16,-4 -36,-5 -38,4 C-30,14 -15,14 0,2Z" fill-opacity="0.22"/>
+    <!-- Right petal -->
+    <path d="M0,2 C16,-4 36,-5 38,4 C30,14 15,14 0,2Z" fill-opacity="0.22"/>
+    <!-- Inner left -->
+    <path d="M0,2 C-9,-6 -22,-5 -24,3 C-18,10 -9,9 0,2Z" fill-opacity="0.16"/>
+    <!-- Inner right -->
+    <path d="M0,2 C9,-6 22,-5 24,3 C18,10 9,9 0,2Z" fill-opacity="0.16"/>
+    <!-- Stem -->
+    <rect x="-0.75" y="2" width="1.5" height="14" fill-opacity="0.4" rx="0.75"/>
+    <!-- Base arc -->
+    <path d="M-8,16 Q0,20 8,16" stroke="#8DA399" stroke-opacity="0.3" stroke-width="1" fill="none"/>
+  </g>
+
+  <!-- Association text -->
+  <text x="68" y="500"
+    font-family="'Manrope', sans-serif"
+    font-size="12"
+    fill="#8DA399"
+    letter-spacing="0.3">In Association with Vishoka Welfare Association</text>
+
+  <!-- Trailing accent dots -->
+  <circle cx="68"  cy="526" r="2.5" fill="#8DA399" opacity="0.42"/>
+  <circle cx="79"  cy="526" r="2.5" fill="#8DA399" opacity="0.25"/>
+  <circle cx="90"  cy="526" r="2.5" fill="#8DA399" opacity="0.12"/>
+
+  <!-- Corner ornament bottom-left -->
+  <path d="M0,655 L0,620 L35,620" stroke="#8DA399" stroke-opacity="0.2" stroke-width="1" fill="none"/>
+  <path d="M1200,655 L1200,620 L1165,620" stroke="#8DA399" stroke-opacity="0.12" stroke-width="1" fill="none"/>
+
+
+  <!-- ═══════════ RIGHT COLUMN ═══════════ -->
+
+  <!-- Section label -->
+  <text x="638" y="86"
+    font-family="'Manrope', sans-serif"
+    font-size="9.5"
+    fill="#8DA399"
+    letter-spacing="3.8"
+    font-weight="700">WELLNESS PACKAGES</text>
+  <rect x="638" y="97" width="494" height="1" fill="#8DA399" opacity="0.14"/>
+
+
+  <!-- ── SERVICE 1 ── y=118 -->
+  <g transform="translate(638, 118)">
+    <rect x="0" y="0" width="3" height="34" rx="1.5" fill="#8DA399"/>
+    <text x="17" y="15"
+      font-family="'Manrope', sans-serif" font-size="15" fill="#FFFFFF" font-weight="700">Yoga &amp; Wellness</text>
+    <text x="17" y="31"
+      font-family="'Manrope', sans-serif" font-size="12.5" fill="#96A898">Expert-led Meditation &amp; Mindfulness Sessions</text>
+  </g>
+  <rect x="638" y="164" width="494" height="0.5" fill="#8DA399" opacity="0.12"/>
+
+  <!-- ── SERVICE 2 ── y=180 -->
+  <g transform="translate(638, 180)">
+    <rect x="0" y="0" width="3" height="34" rx="1.5" fill="#8DA399"/>
+    <text x="17" y="15"
+      font-family="'Manrope', sans-serif" font-size="15" fill="#FFFFFF" font-weight="700">Naturopathy Treatment</text>
+    <text x="17" y="31"
+      font-family="'Manrope', sans-serif" font-size="12.5" fill="#96A898">Specialized Therapy by Experts</text>
+  </g>
+  <rect x="638" y="226" width="494" height="0.5" fill="#8DA399" opacity="0.12"/>
+
+  <!-- ── SERVICE 3 ── y=242 -->
+  <g transform="translate(638, 242)">
+    <rect x="0" y="0" width="3" height="34" rx="1.5" fill="#8DA399"/>
+    <text x="17" y="15"
+      font-family="'Manrope', sans-serif" font-size="15" fill="#FFFFFF" font-weight="700">Complete Care Packages</text>
+    <text x="17" y="31"
+      font-family="'Manrope', sans-serif" font-size="12.5" fill="#96A898">Elderly Care Plan &amp; Home Visit Physiotherapy</text>
+  </g>
+  <rect x="638" y="288" width="494" height="0.5" fill="#8DA399" opacity="0.12"/>
+
+  <!-- ── SERVICE 4 ── y=304 -->
+  <g transform="translate(638, 304)">
+    <rect x="0" y="0" width="3" height="34" rx="1.5" fill="#8DA399"/>
+    <text x="17" y="15"
+      font-family="'Manrope', sans-serif" font-size="15" fill="#FFFFFF" font-weight="700">Customized Daily Plans</text>
+    <text x="17" y="31"
+      font-family="'Manrope', sans-serif" font-size="12.5" fill="#96A898">Flexible Daily / Weekly / Monthly Routines</text>
+  </g>
+  <rect x="638" y="350" width="494" height="0.5" fill="#8DA399" opacity="0.12"/>
+
+  <!-- ── SERVICE 5 ── y=366 -->
+  <g transform="translate(638, 366)">
+    <rect x="0" y="0" width="3" height="34" rx="1.5" fill="#8DA399"/>
+    <text x="17" y="15"
+      font-family="'Manrope', sans-serif" font-size="15" fill="#FFFFFF" font-weight="700">Doorstep Healthcare</text>
+    <text x="17" y="31"
+      font-family="'Manrope', sans-serif" font-size="12.5" fill="#96A898">Ab Har Mareez Ko Milega Ghar Par Sahi Ilaaj</text>
+  </g>
+
+  <!-- CTA box -->
+  <rect x="638" y="432" width="494" height="1" fill="#8DA399" opacity="0.18"/>
+  <rect x="638" y="447" width="494" height="84" rx="4" fill="url(#cta-fill-y)" stroke="#8DA399" stroke-opacity="0.1" stroke-width="1"/>
+  <text x="660" y="481"
+    font-family="'Manrope', sans-serif"
+    font-size="10"
+    fill="#C5A065"
+    letter-spacing="2.8"
+    font-weight="700">BEGIN YOUR WELLNESS JOURNEY</text>
+  <text x="660" y="501"
+    font-family="'Manrope', sans-serif"
+    font-size="12.5"
+    fill="#C5C2B8">Connect with us to explore personalized wellness programs</text>
+
+  <!-- Right trailing dots -->
+  <circle cx="638"  cy="556" r="2.2" fill="#8DA399" opacity="0.38"/>
+  <circle cx="648"  cy="556" r="2.2" fill="#8DA399" opacity="0.22"/>
+  <circle cx="658"  cy="556" r="2.2" fill="#8DA399" opacity="0.1"/>
+
+</svg>
